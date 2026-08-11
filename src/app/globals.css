@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #f7f1e8;
+  --cream-deep: #ebe0d0;
+  --sand: #d4c4a8;
+  --ink: #1c2a24;
+  --ink-muted: #5a6b62;
+  --teal: #1f6f5b;
+  --teal-soft: #2a8f74;
+  --coral: #c45c3e;
+  --gold: #c9a227;
+  --grade-a: #1f6f5b;
+  --grade-b: #3d8b6e;
+  --grade-c: #c9a227;
+  --grade-d: #c47a3e;
+  --grade-e: #b33a2b;
+  --surface: rgba(255, 252, 247, 0.82);
+  --line: rgba(28, 42, 36, 0.12);
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 120% 80% at 10% -10%, #dff0ea 0%, transparent 55%),
+    radial-gradient(ellipse 90% 60% at 100% 0%, #f3e2c8 0%, transparent 50%),
+    linear-gradient(180deg, var(--cream) 0%, #f3ebe0 45%, #e8dfd2 100%);
+  font-family: var(--font-body), "Noto Sans SC", "Noto Sans TC", system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display), "Noto Serif SC", "Noto Serif TC", Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.shell {
+  width: min(1100px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-radius: 999px;
+  padding: 0.7rem 1.25rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: var(--teal);
+  color: #f8fffc;
+}
+
+.btn-primary:hover {
+  background: var(--teal-soft);
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.btn-danger {
+  background: transparent;
+  border-color: rgba(179, 58, 43, 0.35);
+  color: var(--grade-e);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.field label {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 0.75rem;
+  padding: 0.7rem 0.85rem;
+  font: inherit;
+  color: var(--ink);
+}
+
+.field textarea {
+  min-height: 5rem;
+  resize: vertical;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  padding: 1.25rem 1.4rem;
+  backdrop-filter: blur(8px);
+}
+
+.grade-pill {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.9rem;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: white;
+}
+
+.grade-A { background: var(--grade-a); }
+.grade-B { background: var(--grade-b); }
+.grade-C { background: var(--grade-c); }
+.grade-D { background: var(--grade-d); }
+.grade-E { background: var(--grade-e); }
+
+.fade-up {
+  animation: fadeUp 0.55s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bar-track {
+  height: 0.55rem;
+  border-radius: 999px;
+  background: rgba(28, 42, 36, 0.08);
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: inherit;
+  transition: width 0.6s ease;
+}

@@ -1,0 +1,109 @@
+{
+  "brand": "Baby Physical Assessment",
+  "tagline": "0–6y developmental observation & gap grading",
+  "subtitle": "Based on the IAHP Developmental Profile, compared with home observations.",
+  "createBaby": "New baby profile",
+  "myBabies": "My babies",
+  "noBabies": "No profiles yet. Create the first baby to begin.",
+  "open": "Open",
+  "delete": "Delete",
+  "language": "Language",
+  "locales": {
+    "zh-CN": "简体中文",
+    "zh-TW": "繁體中文",
+    "en": "English"
+  },
+  "form": {
+    "name": "Name / nickname",
+    "birthDate": "Birth date",
+    "sex": "Sex",
+    "female": "Female",
+    "male": "Male",
+    "unspecified": "Prefer not to say",
+    "cityTier": "City tier (China)",
+    "education": "Parent education",
+    "educationLevels": {
+      "primary": "Junior high or below",
+      "secondary": "High school / vocational",
+      "college": "College / bachelor",
+      "graduate": "Graduate or above"
+    },
+    "cityTiers": {
+      "1": "Tier 1",
+      "2": "Tier 2",
+      "3": "Tier 3",
+      "4": "Tier 4",
+      "5": "Tier 5+"
+    },
+    "notes": "Notes",
+    "save": "Save & open",
+    "cancel": "Cancel"
+  },
+  "template": {
+    "label": "Participation template",
+    "lite": "Lite",
+    "standard": "Standard",
+    "deep": "Deep",
+    "liteDesc": "Quick yes/no per domain",
+    "standardDesc": "Full six domains + short notes",
+    "deepDesc": "Per-domain detail + physiology + stage tips"
+  },
+  "baby": {
+    "age": "Age",
+    "months": "months",
+    "profile": "Personal profile",
+    "assess": "Start / continue assessment",
+    "import": "Import CSV",
+    "report": "Gap report",
+    "backHome": "Back to list",
+    "lastAssessment": "Latest assessment",
+    "noAssessment": "Not assessed yet",
+    "overall": "Overall grade",
+    "domains": "Six domains"
+  },
+  "assess": {
+    "title": "Developmental assessment",
+    "instruction": "Select the highest stage stably achieved in each domain. If unsure, leave blank or pick a lower stage.",
+    "highestStage": "Highest stage achieved",
+    "none": "Not yet Stage I",
+    "domainNotes": "Observation notes",
+    "physiological": "Physiological log (optional)",
+    "sleepHours": "Sleep hours / day",
+    "feedings": "Feedings / day",
+    "outdoor": "Outdoor minutes / day",
+    "weight": "Weight (kg)",
+    "height": "Height (cm)",
+    "save": "Save & view report",
+    "next": "Next",
+    "prev": "Back"
+  },
+  "report": {
+    "title": "Gap report A–E",
+    "overall": "Overall",
+    "expected": "Expected stage for age",
+    "achieved": "Achieved stage",
+    "gap": "Stage gap",
+    "tips": "Training & parenting tips",
+    "grades": {
+      "A": "Superior / advanced",
+      "B": "On standard",
+      "C": "Mild delay",
+      "D": "Near delayed",
+      "E": "Significant delay"
+    },
+    "disclaimer": "For home observation and early stimulation only — not a medical diagnosis."
+  },
+  "import": {
+    "title": "Import data",
+    "hint": "Upload a questionnaire-style CSV. Creates an assessment snapshot for this baby.",
+    "button": "Choose CSV",
+    "success": "Import successful",
+    "error": "Could not parse file",
+    "sample": "Columns may include vision/hearing/tactile/mobility/language/manual and stage numbers."
+  },
+  "sources": {
+    "title": "Standards",
+    "body": "Primary: IAHP / Glenn Doman Developmental Profile (7 stages × 6 domains). Cross-ref: HK FHS child development materials; WHO motor milestones (informative)."
+  },
+  "footer": "Home observation aid · Not a medical diagnosis · Baby Physical Assessment"
+}
